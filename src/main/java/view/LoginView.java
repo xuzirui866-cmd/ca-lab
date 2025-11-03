@@ -12,6 +12,7 @@ import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import java.beans.PropertyChangeEvent;
 import java.beans.PropertyChangeListener;
+import java.util.function.ToDoubleBiFunction;
 
 /**
  * The View for when the user is logging into the program.
@@ -141,6 +142,8 @@ public class LoginView extends JPanel implements ActionListener, PropertyChangeL
 
     private void setFields(LoginState state) {
         usernameInputField.setText(state.getUsername());
+        // TODO
+        passwordInputField.setText(state.getPassword());
     }
 
     public String getViewName() {

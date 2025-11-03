@@ -25,7 +25,7 @@ public class LogoutInteractor implements LogoutInputBoundary {
         // * tell the presenter to prepare a success view.
 
 
-        final LogoutOutputData logoutOutputDataData = new LogoutOutputData("");
+        final LogoutOutputData logoutOutputDataData = new LogoutOutputData(this.userDataAccessObject.getCurrentUsername());
 
         logoutPresenter.prepareSuccessView(logoutOutputDataData);
     }
